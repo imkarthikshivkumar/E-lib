@@ -1,0 +1,6 @@
+{
+  "name": "E-LIB",
+  "description": "Every Story. One Library.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
